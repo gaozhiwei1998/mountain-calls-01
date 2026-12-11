@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<style>
+  body{background:#10141c;color:#e8e3d5;font-family:ui-monospace,Menlo,Consolas,monospace;margin:0}
+  #wrap{width:1240px;margin:14px auto}
+  h1{font-size:30px;margin:0 0 4px;color:#f2c14e;letter-spacing:1px}
+  #sub{color:#9fb4c7;margin-bottom:10px;font-size:15px}
+  #cols{display:flex;gap:14px}
+  #map{background:#0a0e14;border:2px solid #3a4a5f;padding:12px 14px;font-size:19px;line-height:1.18;white-space:pre}
+  #side{flex:1;background:#161d29;border:2px solid #3a4a5f;padding:12px 16px;font-size:16px;line-height:1.45}
+  #side h2{font-size:17px;color:#f2c14e;margin:10px 0 4px}
+  #side h2:first-child{margin-top:0}
+  .warn{color:#ff8a7a}.good{color:#9fe8a9}.dim{color:#9fb4c7}.gold{color:#f2c14e}
+  #log{background:#0a0e14;border:2px solid #3a4a5f;margin-top:12px;padding:10px 14px;font-size:16px;line-height:1.4;min-height:92px;white-space:pre-wrap}
+  #foot{color:#9fb4c7;font-size:14px;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>WHEN THE MOUNTAIN CALLS</h1>
+  <div id="sub">An original ASCII roguelike — cross nine regions, settle the seed's quest, and come back through a changed pass. Death ends the run.</div>
+  <div id="cols"><div id="map"></div><div id="side"></div></div>
+  <div id="log"></div>
+  <div id="foot">Move: arrows / WASD / HJKL &nbsp;·&nbsp; Bump to strike &nbsp;·&nbsp; 1-4 encounter choices &nbsp;·&nbsp; G pick up / swap gear &nbsp;·&nbsp; . wait &nbsp;·&nbsp; R new seed &nbsp;·&nbsp; All art is original ASCII drawn by the entrant; no external asset packs used.</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
